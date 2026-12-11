@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- DEMO: que Google no la indexe. Borrar esta línea el día de la entrega. -->
+<meta name="robots" content="noindex, nofollow">
+<title>Pastelería</title>
+<meta name="description" content="">
+<meta name="theme-color" content="#B8EEDF">
+<!-- Favicon: los colores se cambian dentro de favicon.svg; favicon.png es la versión para el móvil -->
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.png">
+<script>document.documentElement.className += ' js'; if ('scrollRestoration' in history) history.scrollRestoration = 'manual';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="estilos.css?v=24">
+</head>
+<body>
+<!-- Pantalla de carga: se ve mientras llegan la foto de portada y las letras (máximo unos segundos). -->
+<div class="cargador" aria-hidden="true">
+  <div class="cargador-centro">
+    <span class="cargador-fideos"><i></i><i></i><i></i></span>
+    <span class="cargador-num">0</span>
+  </div>
+  <svg class="cargador-goteo" viewBox="0 0 1440 120" preserveAspectRatio="xMidYMin slice"><path d="M0 0H1440V24H1302Q1290 24 1290 36V70A14 14 0 0 1 1262 70V36Q1262 24 1250 24H1010Q998 24 998 36V96A18 18 0 0 1 962 96V36Q962 24 950 24H700Q688 24 688 36V58A12 12 0 0 1 664 58V36Q664 24 652 24H420Q408 24 408 36V84A16 16 0 0 1 376 84V36Q376 24 364 24H160Q148 24 148 36V62A13 13 0 0 1 122 62V36Q122 24 110 24H0Z"/></svg>
+</div>
+
+<div id="app"></div>
+
+<noscript>
+  <style>.cargador{display:none}</style>
+  <p class="sin-js">Para ver esta página y encargar tu tarta, activa JavaScript.</p>
+</noscript>
+
+<!-- Animaciones: GSAP (ScrollTrigger + SplitText) y Lenis para el scroll suave.
+     Si no cargan, la página se ve y funciona igual, solo que sin animaciones. -->
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+
+<script defer src="datos.js?v=15"></script>
+<script defer src="app.js?v=22"></script>
+</body>
+</html>
