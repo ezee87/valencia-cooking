@@ -1181,3 +1181,10 @@ html.js .cargador { animation-delay: 10s; }
 @media (max-width: 900px) {
   .portada-marco { margin-top: 1.8rem; height: calc(100% - 1.8rem - 1.7rem); }
 }
+
+/* Pantalla de carga con su logo: el fondo, del mismo menta que el círculo del logo, para que parezca recortado */
+html.js .cargador { background: #73DCC7; }
+.cargador-goteo { fill: #73DCC7; }
+.cargador-logo { width: min(230px, 56vw); height: auto; animation: cargador-respira 1.8s ease-in-out infinite alternate; }
+@keyframes cargador-respira { from { transform: scale(.97); } to { transform: scale(1.03); } }
+@media (prefers-reduced-motion: reduce) { .cargador-logo { animation: none; } }
