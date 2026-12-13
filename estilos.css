@@ -1188,3 +1188,27 @@ html.js .cargador { background: #73DCC7; }
 .cargador-logo { width: min(230px, 56vw); height: auto; animation: cargador-respira 1.8s ease-in-out infinite alternate; }
 @keyframes cargador-respira { from { transform: scale(.97); } to { transform: scale(1.03); } }
 @media (prefers-reduced-motion: reduce) { .cargador-logo { animation: none; } }
+
+/* ---------- Móvil: el hero entero cabe en la primera pantalla, sea cual sea el alto del celular ----------
+   La portada mide justo una pantalla (100svh): el texto y el botón toman lo que necesitan y la tarta
+   se queda con el resto, así que se encoge en los celulares bajos y crece en los altos. */
+@media (max-width: 900px) {
+  .portada { height: 100svh; min-height: 0; align-items: stretch; padding-top: calc(var(--cab) - .5rem); padding-bottom: clamp(.6rem, 2svh, 1.2rem); }
+  .portada-grid { align-self: stretch; height: auto; display: flex; flex-direction: column; align-items: center; gap: clamp(.25rem, 1svh, .7rem); }
+  .portada-lugar { font-size: clamp(.56rem, 1.5svh, .7rem); }
+  .portada-lugar::before { display: none; }
+  .portada-titulo { font-size: min(clamp(2rem, 11vw, 4.6rem), 5.2svh); }
+  .portada-escena { flex: 1 1 0; min-height: 0; height: auto; width: 100%; max-width: 560px; margin: 0 0 clamp(.3rem, 1.2svh, .8rem); top: 0; --baja: 0px; }
+  .portada-marco { margin-top: clamp(.6rem, 2svh, 1.8rem); height: calc(100% - clamp(.6rem, 2svh, 1.8rem) - clamp(1.6rem, 4.6svh, 2.6rem)); }
+  .portada-marca { bottom: 0; }
+  .portada-marca .marca-nombre { font-size: clamp(1.3rem, 4svh, 2.4rem); }
+  .portada-marca .marca-firma { font-size: clamp(1rem, 2.9svh, 1.6rem); }
+  .portada-sub { font-size: clamp(.76rem, 1.85svh, 1rem); line-height: 1.32; }
+  .portada-acciones { margin-top: 0; gap: clamp(.35rem, 1.2svh, .8rem); }
+  .portada .boton { min-height: clamp(2.5rem, 6svh, 3.4rem); font-size: clamp(.88rem, 2svh, 1.04rem); }
+  .nota-google { padding-top: clamp(.3rem, 1svh, .8rem); gap: .6rem; }
+  .nota-google b { font-size: clamp(1.3rem, 3.2svh, 1.9rem); }
+  .nota-google small { font-size: clamp(.7rem, 1.6svh, .85rem); }
+  .estrellas svg { width: clamp(11px, 1.8svh, 15px); height: clamp(11px, 1.8svh, 15px); }
+  .pegatina { width: min(clamp(74px, 21vw, 118px), 14svh); }
+}
