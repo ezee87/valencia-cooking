@@ -192,6 +192,7 @@ html.js.listo .cargador { display: none; }
 @media (max-width: 980px) {
   .cab-nav { display: none; }
   .boton-menu { display: block; }
+  .cab-acciones .boton { display: none; }   /* en el móvil «Encargar» solo sale dentro del menú abierto */
 }
 @media (max-width: 420px) {
   .cab-acciones .boton { padding-inline: 1em; }
